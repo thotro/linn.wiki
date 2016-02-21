@@ -1,0 +1,12 @@
+Example outputs
+---------------
+
+[BasicExample.java](https://github.com/thotro/linn/blob/master/linn.examples/src/main/java/linn/examples/BasicExample.java): Single rule `H ---> + F H` with `+` being a one radian rotation of yaw and axiom `H`:
+
+![](https://github.com/thotro/linn/blob/master/linn.examples/out/BasicExample.png) 
+
+[SierpinskiExample.java](https://github.com/thotro/linn/blob/master/linn.examples/src/main/java/linn/examples/SierpinskiExample.java): Two rules, namely `A ---> B - A - B` and `B ---> A + B + A` (both `A` and `B` reflect `F` productions) with `+` and `-` being a 60 degrees rotation of yaw and axiom `A`:
+
+![](https://github.com/thotro/linn/blob/master/linn.examples/out/SierpinskiExample.png) 
+
+
