@@ -9,4 +9,8 @@ Example outputs
 
 ![](https://github.com/thotro/linn/blob/master/linn.examples/out/SierpinskiExample.png) 
 
+[IslandsAndLakesExample.java](https://github.com/thotro/linn/blob/master/linn.examples/src/main/java/linn/examples/IslandsAndLakesExample.java): Two rules, namely `A ---> A + B - A A + A + A A + A B + A A - B + A A - A - A A - A B - A A A` and `B ---> B B B B B B` (`A` reflects an `F` production and `B` reflects an `f` production) with `+` and `-` being a 90 degrees rotation of yaw and axiom `A + A + A + A`:
+
+![](https://github.com/thotro/linn/blob/master/linn.examples/out/SierpinskiExample.png) 
+
 
