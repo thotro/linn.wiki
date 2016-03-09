@@ -1,7 +1,7 @@
 Example outputs
 ---------------
 
-[BasicExample.java](https://github.com/thotro/linn/blob/master/linn.examples/src/main/java/linn/examples/BasicExample.java): Single rule `H ---> + F H` with `+` being a one radian rotation of yaw and axiom `H`:
+[BasicExample.java](https://github.com/thotro/linn/blob/master/linn.examples/src/main/java/linn/examples/BasicExample.java): Single rule `H ---> + F H` with `+` being a one radian rotation of yaw (i.e. around the axis that initially points out of your computer screen) and axiom `H`:
 
 ![](https://github.com/thotro/linn/blob/master/linn.examples/out/BasicExample.png) 
 
